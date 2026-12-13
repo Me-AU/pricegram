@@ -1,6 +1,6 @@
 # Pricegram
 
-I was the data engineer on a five-person founding team building a price comparison product. I built retailer crawlers and worked on the data pipeline that connected listings to comparison results. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+Four teammates and I built Pricegram to help shoppers compare the same product across stores. As the founding team’s data engineer, I co-designed the product and built the retailer crawlers and data pipeline behind the comparisons. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
 
 ## What changes the better deal?
 
