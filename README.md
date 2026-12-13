@@ -1,6 +1,16 @@
 # Pricegram
 
-Pricegram was a team project that made it easier to compare products across online stores. The team reached the finals of NUST’s FICS 2023 program. [NUST SEECS graduate booklet](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33)
+I was the data engineer on a five-person founding team building a price comparison product. I built retailer crawlers and worked on the data pipeline that connected listings to comparison results. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+
+## What changes the better deal?
+
+Two shops sell the same lamp under slightly different model codes. One charges less for the item but adds delivery. How should a buyer compare the offers if only one shop lists a warranty?
+
+[![The lower item price loses its advantage after delivery. One warranty remains unknown.](https://raw.githubusercontent.com/Me-AU/pricegram-crawler/main/example/comparison.png)](https://github.com/Me-AU/pricegram-crawler#reproduce-the-comparison)
+
+[Try the offline comparison](https://github.com/Me-AU/pricegram-crawler#reproduce-the-comparison) · [Inspect the output](https://github.com/Me-AU/pricegram-crawler/blob/main/example/expected.json) · [See my crawler changes](https://github.com/Me-AU/pricegram-crawler#the-team-project)
+
+This independent example uses fictional HTML pages. It traces discovery, extraction, model matching and delivered price without a live retailer or a running storefront.
 
 ## Components
 
@@ -11,6 +21,4 @@ Pricegram was a team project that made it easier to compare products across onli
 | [Search](submodules/pricegram_search) | Python search component. |
 | Frontend | Part of the original team project. This repository records its submodule reference. Access to the linked repository may be required. |
 
-I contributed to the crawler and data pipeline, including script organization, retailer-specific error handling and browser-driver setup. For a concrete example, look at the Czone and TechGlobe code in the [crawler repository](https://github.com/Me-AU/pricegram-crawler).
-
-This repository is a project index. [The submodule configuration](.gitmodules) records the component repositories. The availability of each linked component determines whether a complete checkout can be reproduced.
+This repository is a team project index. The [submodule configuration](.gitmodules) records the original components. A complete live checkout depends on access to each service, including the frontend.
