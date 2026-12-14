@@ -1,8 +1,8 @@
 # Pricegram
 
-The lowest advertised price can be the more expensive order by the time a shopper reaches checkout. We built Pricegram to help people compare offers across Pakistani stores, including the terms behind the price.
+I co-designed Pricegram, a shopping comparison product for Pakistan, as the data engineer on its five-person founding team. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
 
-I was the data engineer on the five-person founding team. I helped decide what made two offers comparable, then built the crawlers and data pipeline to bring them together. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+I built crawlers for five retailers and designed how we represented offers from different stores. A shopper comparing the same item needs to know what delivery costs and which warranty terms each store actually lists.
 
 **[Compare offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)** · [Explore the five retailers](https://github.com/Me-AU/pricegram-crawler#the-team-project)
 
