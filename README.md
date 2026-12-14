@@ -1,10 +1,10 @@
 # Pricegram
 
-I co-designed Pricegram, a shopping comparison product for Pakistan, as the data engineer on its five-person founding team. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+Four teammates and I built Pricegram to help Pakistani shoppers compare offers for the same product across stores. Our venture reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
 
-I built crawlers for five retailers and designed how we represented offers from different stores. A shopper comparing the same item needs to know what delivery costs and which warranty terms each store actually lists.
+As the founding team’s data engineer, I co-designed the product and built crawlers for five retailers. Two shops can list the same model, yet only one may quote delivery or describe the warranty. We needed to keep those terms attached to each seller’s offer.
 
-**[Compare offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)** · [Explore the five retailers](https://github.com/Me-AU/pricegram-crawler#the-team-project)
+**[From storefront to checkout](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** · [Explore the five retailers](https://github.com/Me-AU/pricegram-crawler#the-team-project) · [Compare offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
 ~~~mermaid
 flowchart LR
@@ -20,17 +20,25 @@ flowchart LR
 
 I split the crawlers into two jobs. The first walked a retailer’s catalog and collected product links. The second opened each listing and extracted its price, model and specifications. When a store changed its product page, I could work on that parser without rewriting how we found products.
 
-The [original retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) include Czone, TechGlobe, Daraz, MegaPK and PriceOye. I worked on browser setup and error handling as well as extraction. Those scripts show the team project as we built it. The example below lets you follow two offers without depending on today’s store layouts.
+The [original retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) cover Czone, TechGlobe, Daraz, MegaPK and PriceOye. I also worked on browser setup and error handling.
+
+Take Czone. The [catalog script](https://github.com/Me-AU/pricegram-crawler/blob/main/Scraping/Czone/fetch_links.py) saves product links by category. The [product parser](https://github.com/Me-AU/pricegram-crawler/blob/main/Scraping/Czone/product_scraper.py) reads each page and writes JSON. It breaks the warranty into type, duration and unit, but leaves `delivery_fee` unset. Treating that blank as free shipping would give this offer an advantage the listing never established.
+
+## How a shopper finds a product
+
+The team’s [search example](https://github.com/geetu040/pricegram_search/blob/b2d5a74f4a45e02310e28ba519b7fd53604bb1d4/README.md) shows a shopper looking for a laptop with **a Core i5 processor, 16 GB of RAM and a 512 GB SSD**. The [search engine](https://github.com/geetu040/pricegram_search/blob/b2d5a74f4a45e02310e28ba519b7fd53604bb1d4/pricegram_search/engine.py) turns the seven possible nonempty combinations into vectors and ranks products by their average cosine similarity to those queries. It fetches the shortlisted records by ID, then [checks their individual fields](https://github.com/geetu040/pricegram_search/blob/b2d5a74f4a45e02310e28ba519b7fd53604bb1d4/pricegram_search/utils.py) to reorder results within each group.
+
+Two different laptops could meet all three requirements. Search narrows the field. Comparing prices still requires checking that the offers describe the same model and configuration.
 
 ## What changes the better deal?
 
-Two shops sell the same lamp under slightly different model codes. One charges less for the item but adds delivery. How should a buyer compare the offers if only one shop lists a warranty?
+In this **independent example with fictional stores**, Arc Supply and Elm Market list the same lamp as `BM-20` and `BM 20`. Arc’s item price is PKR 150 lower. Arc charges PKR 300 for delivery, so Elm costs PKR 150 less at checkout. Only Arc lists a one-year warranty. A buyer who requires a documented warranty has a reason to pay the extra PKR 150.
 
 [![The lower item price loses its advantage after delivery. One warranty remains unknown.](https://raw.githubusercontent.com/Me-AU/pricegram-crawler/main/example/comparison.png)](https://github.com/Me-AU/pricegram-crawler#reproduce-the-comparison)
 
 [Try the offline comparison](https://github.com/Me-AU/pricegram-crawler#reproduce-the-comparison) · [Inspect the output](https://github.com/Me-AU/pricegram-crawler/blob/main/example/expected.json) · [See my crawler changes](https://github.com/Me-AU/pricegram-crawler#the-team-project)
 
-This independent example uses fictional HTML pages. It traces discovery, extraction, model matching and delivered price without a live retailer or a running storefront.
+The example runs on local HTML pages. Its small model-code matching rule is specific to the two listings. It lets you trace discovery, extraction and the final price without running the team’s search service or a live storefront.
 
 ## Components
 
