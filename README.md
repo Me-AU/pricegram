@@ -1,6 +1,20 @@
 # Pricegram
 
-I was the data engineer on Pricegram’s five-person founding team. We built a price comparison product for people shopping across Pakistani retailers. I worked on the shopping experience, the product data we needed and the pipeline that collected it. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+The lowest advertised price can be the more expensive order by the time a shopper reaches checkout. We built Pricegram to help people compare offers across Pakistani stores, including the terms behind the price.
+
+I was the data engineer on the five-person founding team. I helped decide what made two offers comparable, then built the crawlers and data pipeline to bring them together. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+
+**[Compare offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)** · [Explore the five retailers](https://github.com/Me-AU/pricegram-crawler#the-team-project)
+
+~~~mermaid
+flowchart LR
+    A[Retailer catalogs] --> B[Discover listings]
+    B --> C[Store-specific parsers]
+    C --> D[Comparable offers]
+    D --> E[Search and comparison]
+~~~
+
+*Product workflow. The original retailer scripts and the independent checkout example are linked separately below.*
 
 ## From retailer pages to comparable offers
 
