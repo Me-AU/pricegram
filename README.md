@@ -2,7 +2,7 @@
 
 Four teammates and I built Pricegram to help Pakistani shoppers compare offers for the same product across stores. Our venture reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
 
-As the founding team’s data engineer, I co-designed the product and built crawlers for five retailers. Two shops can list the same model, yet only one may quote delivery or describe the warranty. We needed to keep those terms attached to each seller’s offer.
+On the founding team, I co-designed the product and built the crawlers for five retailers. A shopper searching for a laptop with 16 GB of RAM should find it whether the seller put that detail in the title or in a specification table. We kept the seller’s original terms alongside the fields our [search service](#how-a-shopper-finds-a-product) used to rank matches.
 
 **[From storefront to checkout](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** · [Explore the five retailers](https://github.com/Me-AU/pricegram-crawler#the-team-project) · [Compare offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
