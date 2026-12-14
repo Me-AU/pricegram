@@ -1,6 +1,12 @@
 # Pricegram
 
-Four teammates and I built Pricegram to help shoppers compare the same product across stores. As the founding team’s data engineer, I co-designed the product and built the retailer crawlers and data pipeline behind the comparisons. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+I was the data engineer on Pricegram’s five-person founding team. We built a price comparison product for people shopping across Pakistani retailers. I worked on the shopping experience, the product data we needed and the pipeline that collected it. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+
+## From retailer pages to comparable offers
+
+I split the crawlers into two jobs. The first walked a retailer’s catalog and collected product links. The second opened each listing and extracted its price, model and specifications. When a store changed its product page, I could work on that parser without rewriting how we found products.
+
+The [original retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) include Czone, TechGlobe, Daraz, MegaPK and PriceOye. I worked on browser setup and error handling as well as extraction. Those scripts show the team project as we built it. The example below lets you follow two offers without depending on today’s store layouts.
 
 ## What changes the better deal?
 
