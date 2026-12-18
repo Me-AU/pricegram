@@ -1,8 +1,8 @@
 # Pricegram
 
-Four teammates and I built Pricegram to help Pakistani shoppers compare offers for the same product across stores. Our venture reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+A shopper looking for a laptop with 16 GB of RAM should find it whether a retailer lists memory in the title or in a table. Four teammates and I built Pricegram so Pakistani shoppers could compare offers across stores. Our venture reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
 
-On the founding team, I co-designed the product and built the crawlers for five retailers. A shopper searching for a laptop with 16 GB of RAM should find it whether the seller put that detail in the title or in a specification table. We kept the seller’s original terms alongside the fields our [search service](#how-a-shopper-finds-a-product) used to rank matches.
+As the founding data engineer, I co-designed the product and built the integrations for five retailers. We kept the seller’s terms beside the searchable fields. In our [search example](#how-a-shopper-finds-a-product), three requirements become seven queries, then the engine checks each shortlisted laptop against the requested configuration.
 
 **[From storefront to checkout](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** · [Explore the five retailers](https://github.com/Me-AU/pricegram-crawler#the-team-project) · [Compare offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
