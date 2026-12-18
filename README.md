@@ -1,8 +1,10 @@
 # Pricegram
 
-A shopper looking for a laptop with 16 GB of RAM should find it whether a retailer lists memory in the title or in a table. Four teammates and I built Pricegram so Pakistani shoppers could compare offers across stores. Our venture reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+Two laptops can share a processor, memory size and storage capacity and still be different models. We built Pricegram to help Pakistani shoppers compare the exact configuration across five retailers. Our five-person team reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
 
-As the founding data engineer, I co-designed the product and built the integrations for five retailers. We kept the seller’s terms beside the searchable fields. In our [search example](#how-a-shopper-finds-a-product), three requirements become seven queries, then the engine checks each shortlisted laptop against the requested configuration.
+As founding data engineer, I co-designed the product and built all five retailer integrations. I kept the seller’s original terms alongside the searchable fields so shoppers could see what each offer included.
+
+In our team’s [search example](#how-a-shopper-finds-a-product), three requirements become seven queries. The search engine ranks candidates, then checks individual specifications against the shopper’s request.
 
 **[From storefront to checkout](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** · [Explore the five retailers](https://github.com/Me-AU/pricegram-crawler#the-team-project) · [Compare offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
