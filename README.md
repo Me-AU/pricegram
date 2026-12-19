@@ -1,12 +1,10 @@
-# Pricegram · Product search and price comparison across five Pakistani retailers
+# Pricegram
 
-<a name="pricegram"></a>
+A shopper asks for a Core i5 laptop with 16 GB of RAM and a 512 GB SSD. [Pricegram turns those three requirements into seven queries](#how-a-shopper-finds-a-product), ranks candidates and checks the shortlisted specifications. We built the service to help shoppers compare offers across five Pakistani retailers.
 
-Two laptops can share a processor, memory and storage capacity and still be different models. A shopper comparing prices needs to know exactly which machine each store is offering.
+As founding data engineer, I co-designed the product and built all five retailer integrations. Two laptops can meet every requirement above and still be different models. I captured model numbers and the seller’s original terms alongside the searchable specifications so shoppers could tell the offers apart.
 
-As Pricegram’s founding data engineer, I co-designed the product and built the integrations for all five retailers. I captured model numbers, specifications and seller terms so shoppers could distinguish similar machines and compare offers for the same model.
-
-[See how our team’s search ranks laptops](#how-a-shopper-finds-a-product) and checks individual specifications. Our five-person team reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
+Our five-person team reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
 
 **[From storefront to checkout](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** · [Explore the five retailers](https://github.com/Me-AU/pricegram-crawler#the-team-project) · [Compare offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
