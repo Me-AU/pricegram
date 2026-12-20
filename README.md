@@ -42,6 +42,19 @@ In this **independent example with fictional stores**, Arc Supply and Elm Market
 
 The example runs on local HTML pages. Its small model-code matching rule is specific to the two listings. It lets you trace discovery, extraction and the final price without running the team’s search service or a live storefront.
 
+## Testing Pricegram
+
+We reached the NUST FICS finals in 2023. In 2024, we tested Pricegram from two perspectives.
+
+| Who encounters the problem? | What we checked |
+|---|---|
+| The engineer maintaining a retailer integration | We tested page-count boundaries and invalid inputs, and used test doubles for the browser and file writes. |
+| The shopper returning to an earlier search | We asked students to find their favorites, open price history and navigate to the chatbot in a Maze usability study. |
+
+As founding data engineer, I also worked on the business model. We considered affiliate commissions and advertising. The question for the product was whether shoppers could compare offers fairly when retailers described the same machine differently.
+
+[See the test scenarios](https://me-au.github.io/engineering-case-studies/story-pricegram.html#testing) · [Inspect the original retailer integrations](https://github.com/Me-AU/pricegram-crawler#the-team-project)
+
 ## Components
 
 | Component | Role |
