@@ -1,8 +1,8 @@
 # Pricegram
 
-A shopper asks for a Core i5 laptop with 16 GB of RAM and a 512 GB SSD. [Pricegram turns those three requirements into seven queries](#how-a-shopper-finds-a-product), ranks candidates and checks the shortlisted specifications. We built the service to help shoppers compare offers across five Pakistani retailers.
+Two laptops can meet every requirement and still be different models. A shopper asks for a Core i5 laptop with 16 GB of RAM and a 512 GB SSD. [Pricegram turns those three requirements into seven queries](#how-a-shopper-finds-a-product), ranks candidates and checks the shortlisted specifications. We built the service to help shoppers compare offers across five Pakistani retailers.
 
-As founding data engineer, I co-designed the product and built all five retailer integrations. Two laptops can meet every requirement above and still be different models. I captured model numbers and the seller’s original terms alongside the searchable specifications so shoppers could tell the offers apart.
+As founding data engineer, I designed and built Pricegram with four teammates. I wrote all five retailer integrations and kept model numbers and seller terms alongside the searchable specifications so shoppers could tell the offers apart.
 
 Our five-person team reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33).
 
