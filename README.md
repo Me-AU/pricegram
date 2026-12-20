@@ -1,6 +1,6 @@
 # Pricegram
 
-As founding data engineer, I developed Pricegram with four teammates so shoppers could compare offers across five Pakistani retailers. I built the five retailer integrations and kept model numbers and seller terms beside the searchable specifications.
+As founding data engineer, I developed Pricegram with four teammates to help shoppers in Pakistan compare products. I built all five retailer integrations. Our search combined semantic ranking with field-by-field checks so a shopper could distinguish similar configurations and compare seller terms.
 
 Two laptops can meet every requirement and still be different models. A shopper asks for a Core i5 laptop with 16 GB of RAM and a 512 GB SSD. [Pricegram turns those three requirements into seven queries](#how-a-shopper-finds-a-product), ranks candidates and checks the shortlisted specifications. The model number lets a shopper tell two otherwise similar offers apart.
 
@@ -34,7 +34,7 @@ Two different laptops could meet all three requirements. Search narrows the fiel
 
 ## What changes the better deal?
 
-In this **independent example with fictional stores**, Arc Supply and Elm Market list the same lamp as `BM-20` and `BM 20`. Arc’s item price is PKR 150 lower. Arc charges PKR 300 for delivery, so Elm costs PKR 150 less at checkout. Only Arc lists a one-year warranty. A buyer who requires a documented warranty has a reason to pay the extra PKR 150.
+In the [fictional laptop comparison](https://me-au.github.io/engineering-case-studies/story-pricegram.html#shortlist), Arc Supply and Elm Market list the same Orion 14 configuration. Arc’s item price is PKR 150 lower. At PKR 300 for delivery, Elm costs PKR 150 less at checkout. Only Arc lists a one-year warranty. The offline parser exercise uses a separate desk lamp fixture to test two spellings of its model number.
 
 [![The lower item price loses its advantage after delivery. One warranty remains unknown.](https://raw.githubusercontent.com/Me-AU/pricegram-crawler/main/example/comparison.png)](https://github.com/Me-AU/pricegram-crawler#reproduce-the-comparison)
 
